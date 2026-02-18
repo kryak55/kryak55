@@ -1,16 +1,17 @@
-## Hi there 👋
+**Tech Stack:**
 
-<!--
-**kryak55/kryak55** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+![Golang](https://skillicons.dev/icons?i=golang)
+![Python](https://skillicons.dev/icons?i=python)
+![Bash](https://skillicons.dev/icons?i=bash)
 
-Here are some ideas to get you started:
+![PostgreSQL](https://skillicons.dev/icons?i=postgresql)
+![Redis](https://skillicons.dev/icons?i=redis)
+![MongoDB](https://skillicons.dev/icons?i=mongodb)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+![Nginx](https://skillicons.dev/icons?i=nginx)
+![Docker](https://skillicons.dev/icons?i=docker)
+
+
+**My social media:**
+
+[![Telegram](https://img.shields.io/badge/Telegram-v1?style=for-the-badge&logo=telegram&color=black)](https://t.me/kryak55)
